@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi there, I'm Tomás 👋
 
-<!--
-**tomimrl/tomimrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Software Engineering student building a strong technical foundation at Instituto Politécnico Superior, heading towards a B.S. in Computer Science at UNR.
 
-Here are some ideas to get you started:
+### 💻 Tech Stack
+* **Languages:** C, Haskell, Python, JavaScript/TypeScript, HTML/CSS, SQL
+* **Web & Graphics:** Next.js, React, Node.js, Three.js
+* **Systems & Tools:** Linux (CachyOs), Windows 11 IoT Enterprise LTSC, Git/GitHub, Photoshop, Blender
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Currently Working On
+* Architecting optimized web applications and scalable software solutions.
+* Deepening my knowledge in functional programming.
+
+📫 **Reach me at:** [tomasmerlonetti@gmail.com](mailto:tomasmerlonetti@gmail.com) | [LinkedIn](https://linkedin.com/in/tomasmerlonetti)
